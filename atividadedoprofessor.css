@@ -1,0 +1,54 @@
+/* tag de comentario */
+/* Podemos identificar uma tag pelo nome, pelo id */
+body{
+    background-color: black;
+    background-image: url("https://i.pinimg.com/736x/34/6b/c2/346bc2e7ce0da8322e56a9b1a18b8fee.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+p{
+    color:blue;
+}
+/* sempre chamamos uma tag pelo id, adicionamos o sinal de "#" no inicio */
+#paragrafo{
+    color: purple;
+}
+/* sempre chamamos uma tag pelo classe, adicionamos o sinal de "." no inicio */
+.titulo{
+    color:white;
+    /* adiciona um sublinhado ao texto */
+    text-decoration: underline;
+    /* muda o tamanh da fonte, em medidas em (px,rem) */
+    font-size: 16px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    /* Altera o nivel do negrito da fonte */
+    font-weight: 400;
+    text-decoration-color: antiquewhite;
+}
+
+img{
+    height: 35%;
+    width: 35%;   
+}
+ul{
+    /* altera o estilo da lista */
+    list-style: none;
+    display: flex;
+    li{
+        /* Crie espaçamento interno */
+     padding: 14px;
+     /* altera o arredondamento dos itens */
+     border-radius: 14px;
+     /* altera cor de fundo */
+     background-color: rgb(115, 3, 126);
+     /* crie espaçamento entre os itens */
+     gap:10px;
+
+        a{
+            /* altera cor da fonte */
+            color: blue;
+            text-decoration: none;
+        }
+    }
+
+}
