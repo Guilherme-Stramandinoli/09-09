@@ -42,7 +42,7 @@ ul{
      /* altera cor de fundo */
      background-color: rgb(115, 3, 126);
      /* crie espaçamento entre os itens */
-     gap:10px;
+     gap: 10px;
 
         a{
             /* altera cor da fonte */
